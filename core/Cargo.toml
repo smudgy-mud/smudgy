@@ -101,10 +101,17 @@ url = "2"
 # encryption pure-Rust (no extra OpenSSL linkage). When no secret service is
 # present, keyring errors and the code falls back to its obfuscated-file store.
 # The Flatpak manifest grants --talk-name=org.freedesktop.secrets accordingly.
-# (macOS has the same latent mock-fallback gap — it needs `apple-native` — but is
-# out of scope for the Linux build and untouched here.)
 [target.'cfg(target_os = "linux")'.dependencies]
 keyring = { version = "3", features = ["sync-secret-service", "crypto-rust"] }
+
+# macOS credential store. Without `apple-native`, keyring falls back to the same
+# in-memory mock store described above: every save "succeeds" without writing
+# anything (and removes the obfuscated fallback file as stale), every load comes
+# back `NoEntry`, and nothing persists. `apple-native` targets the login
+# Keychain. Keychain item access is tied to the app's code signature, so the
+# signed release is silent, but unsigned local builds may prompt after a rebuild.
+[target.'cfg(target_os = "macos")'.dependencies]
+keyring = { version = "3", features = ["apple-native"] }
 
 [dev-dependencies]
 # Self-signed certificate generation for the TLS integration test only.
