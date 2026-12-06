@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795979255911,
+  "lastUpdate": 1796583932270,
   "repoUrl": "https://github.com/smudgy-mud/smudgy",
   "entries": {
     "smudgy / main / m8a.2xlarge / Rust 1.97.1": [
@@ -354360,6 +354360,2247 @@ window.BENCHMARK_DATA = {
             "range": "18002.6..18026.4",
             "unit": "ns/iter",
             "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 18002.6..18026.4 ns/iter\nThroughput input: {\"Elements\": 16}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "wbk",
+            "username": "wbk",
+            "email": "ping@walter.dev"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "2b248e5857b154a4cde9e446a1af33ad21038dc2",
+          "message": "Merge pull request #306 from smudgy-mud/chore/drop-stack-ci-triggers\n\nDrop the CI triggers that only served the stacked performance PRs",
+          "timestamp": "2026-11-04T10:07:31Z",
+          "url": "https://github.com/smudgy-mud/smudgy/commit/2b248e5857b154a4cde9e446a1af33ad21038dc2"
+        },
+        "date": 1796583931211,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "atlas_build/cold/10k",
+            "value": 8182535.073015873,
+            "range": "8.16824e+06..8.1988e+06",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 8.16824e+06..8.1988e+06 ns/iter\nThroughput input: {\"Elements\": 10000}"
+          },
+          {
+            "name": "atlas_build/cold/1k",
+            "value": 726861.8094476743,
+            "range": "726105..727639",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 726105..727639 ns/iter\nThroughput input: {\"Elements\": 1000}"
+          },
+          {
+            "name": "atlas_build/cold/50k",
+            "value": 102253947.98333333,
+            "range": "1.01919e+08..1.02653e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.01919e+08..1.02653e+08 ns/iter\nThroughput input: {\"Elements\": 50000}"
+          },
+          {
+            "name": "automap_step/create_room/100k",
+            "value": 11798597.929104477,
+            "range": "1.03623e+07..1.32568e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.03623e+07..1.32568e+07 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "automap_step/create_room/10k",
+            "value": 11583855.3625,
+            "range": "9.92957e+06..1.32706e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 9.92957e+06..1.32706e+07 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "build/aho_corasick",
+            "value": 6379794.642770562,
+            "range": "6.37599e+06..6.38245e+06",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 6.37599e+06..6.38245e+06 ns/iter"
+          },
+          {
+            "name": "build/regex_filtered",
+            "value": 118882823.46493506,
+            "range": "1.18828e+08..1.1896e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 1.18828e+08..1.1896e+08 ns/iter"
+          },
+          {
+            "name": "build/regex_set",
+            "value": 53963276.97922078,
+            "range": "5.30871e+07..5.46616e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 5.30871e+07..5.46616e+07 ns/iter"
+          },
+          {
+            "name": "build/tiered",
+            "value": 32537769.845887445,
+            "range": "3.25237e+07..3.25527e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 3.25237e+07..3.25527e+07 ns/iter"
+          },
+          {
+            "name": "catalogue/sample/dynamic/small",
+            "value": 92.9117013093112,
+            "range": "92.8963..92.9284",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 92.8963..92.9284 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "catalogue/sample/subscribed/large",
+            "value": 6127.158717742421,
+            "range": "6126.34..6128.03",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 6126.34..6128.03 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "catalogue/sample/subscribed/small",
+            "value": 282.67743323665746,
+            "range": "282.629..282.728",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 282.629..282.728 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "catalogue/sample/unsubscribed/large",
+            "value": 91.50766133322286,
+            "range": "91.5009..91.5149",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 91.5009..91.5149 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "catalogue/sample/unsubscribed/small",
+            "value": 86.72384242599757,
+            "range": "86.689..86.7619",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 86.689..86.7619 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "catalogue/snapshot/entries_128",
+            "value": 71770.17426819228,
+            "range": "71748.4..71792.3",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 71748.4..71792.3 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "catalogue/snapshot/entries_512",
+            "value": 301961.7359797547,
+            "range": "301905..302019",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 301905..302019 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "catalogue/snapshot/entries_8",
+            "value": 4254.946734284215,
+            "range": "4253.19..4256.92",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 4253.19..4256.92 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "catalogue/snapshot/leaves_4096",
+            "value": 4675.124036012726,
+            "range": "4674.65..4675.63",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 4674.65..4675.63 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "catalogue/snapshot/leaves_64",
+            "value": 4108.826280139636,
+            "range": "4107.44..4110.34",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 4107.44..4110.34 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "catalogue/snapshot/leaves_65536",
+            "value": 4770.975050456968,
+            "range": "4770.21..4771.8",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 4770.21..4771.8 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "churn_packet/clean",
+            "value": 39927.12341812912,
+            "range": "39756..40103.5",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 39756..40103.5 ns/iter\nThroughput input: {\"Elements\": 100}"
+          },
+          {
+            "name": "churn_packet/create_delete20",
+            "value": 160034039.325,
+            "range": "1.59954e+08..1.60118e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.59954e+08..1.60118e+08 ns/iter\nThroughput input: {\"Elements\": 100}"
+          },
+          {
+            "name": "churn_packet/create_delete20_x4pkg",
+            "value": 165027424.25,
+            "range": "1.64843e+08..1.65203e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.64843e+08..1.65203e+08 ns/iter\nThroughput input: {\"Elements\": 100}"
+          },
+          {
+            "name": "churn_packet/register_plain20",
+            "value": 161714654.775,
+            "range": "1.61619e+08..1.61809e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.61619e+08..1.61809e+08 ns/iter\nThroughput input: {\"Elements\": 100}"
+          },
+          {
+            "name": "churn_packet/register_styled20",
+            "value": 161228880.8,
+            "range": "1.61155e+08..1.61294e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.61155e+08..1.61294e+08 ns/iter\nThroughput input: {\"Elements\": 100}"
+          },
+          {
+            "name": "churn_packet/toggle20",
+            "value": 52298.454500681124,
+            "range": "52125.5..52483.6",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 52125.5..52483.6 ns/iter\nThroughput input: {\"Elements\": 100}"
+          },
+          {
+            "name": "churn_residue/full/10000",
+            "value": 148017034.2,
+            "range": "1.4775e+08..1.48321e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.4775e+08..1.48321e+08 ns/iter\nThroughput input: {\"Elements\": 300000}"
+          },
+          {
+            "name": "churn_residue/literal_absent/1000",
+            "value": 159622857.85,
+            "range": "1.59413e+08..1.59835e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.59413e+08..1.59835e+08 ns/iter\nThroughput input: {\"Elements\": 300000}"
+          },
+          {
+            "name": "churn_residue/literal_absent/5000",
+            "value": 149878530.95,
+            "range": "1.4964e+08..1.5011e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.4964e+08..1.5011e+08 ns/iter\nThroughput input: {\"Elements\": 300000}"
+          },
+          {
+            "name": "churn_residue/literal_disabled/1000",
+            "value": 159295470.575,
+            "range": "1.5906e+08..1.5953e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.5906e+08..1.5953e+08 ns/iter\nThroughput input: {\"Elements\": 300000}"
+          },
+          {
+            "name": "churn_residue/literal_disabled/5000",
+            "value": 156486938.55,
+            "range": "1.56114e+08..1.56937e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.56114e+08..1.56937e+08 ns/iter\nThroughput input: {\"Elements\": 300000}"
+          },
+          {
+            "name": "churn_residue/regex_absent/25",
+            "value": 100264388.1,
+            "range": "1.00031e+08..1.00477e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.00031e+08..1.00477e+08 ns/iter\nThroughput input: {\"Elements\": 300000}"
+          },
+          {
+            "name": "churn_residue/regex_disabled/25",
+            "value": 112946179.8,
+            "range": "1.12573e+08..1.13418e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.12573e+08..1.13418e+08 ns/iter\nThroughput input: {\"Elements\": 300000}"
+          },
+          {
+            "name": "creator_parse/package",
+            "value": 290.65558824808926,
+            "range": "290.605..290.705",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 290.605..290.705 ns/iter"
+          },
+          {
+            "name": "creator_parse/user",
+            "value": 43.32321586657726,
+            "range": "43.3083..43.3383",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 43.3083..43.3383 ns/iter"
+          },
+          {
+            "name": "engine_build/dirty_rebuild/1000",
+            "value": 19846392.203846157,
+            "range": "1.98402e+07..1.9853e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.98402e+07..1.9853e+07 ns/iter"
+          },
+          {
+            "name": "engine_build/dirty_rebuild/10000",
+            "value": 112848988.06000002,
+            "range": "1.12766e+08..1.12928e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.12766e+08..1.12928e+08 ns/iter"
+          },
+          {
+            "name": "engine_build/dirty_rebuild_styled/1000",
+            "value": 19831561.907692306,
+            "range": "1.98221e+07..1.98417e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.98221e+07..1.98417e+07 ns/iter"
+          },
+          {
+            "name": "engine_build/dirty_rebuild_styled/10000",
+            "value": 111955634.28,
+            "range": "1.11807e+08..1.12101e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.11807e+08..1.12101e+08 ns/iter"
+          },
+          {
+            "name": "engine_color_filter/capture_rich_100_occurrences_final_hit",
+            "value": 7011.985255288194,
+            "range": "7010.61..7013.38",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 7010.61..7013.38 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter/capture_rich_one_occurrence",
+            "value": 328.8680669399605,
+            "range": "328.693..329.044",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 328.693..329.044 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter/color_only_empty_pattern_two_spans",
+            "value": 1077.9008097511537,
+            "range": "1077.77..1078.03",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 1077.77..1078.03 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter/exact_one_occurrence",
+            "value": 159.32152238517097,
+            "range": "159.244..159.411",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 159.244..159.411 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter/exact_one_occurrence_color_miss",
+            "value": 68.43809270330408,
+            "range": "68.4231..68.4545",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 68.4231..68.4545 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter/filtered_100_matches",
+            "value": 4056.774402960849,
+            "range": "4055.67..4057.93",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 4055.67..4057.93 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter/filtered_text_miss",
+            "value": 28.615802540740354,
+            "range": "28.5934..28.6413",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 28.5934..28.6413 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter/hsv_one_occurrence",
+            "value": 165.14700417555883,
+            "range": "165.026..165.287",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 165.026..165.287 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter/hsv_one_occurrence_color_miss",
+            "value": 73.74035340478132,
+            "range": "73.6801..73.8136",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 73.6801..73.8136 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter/hsv_range_100_matches_two_spans",
+            "value": 3845.262793608368,
+            "range": "3844.31..3846.28",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 3844.31..3846.28 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter/unfiltered_first_match",
+            "value": 2260.018327364508,
+            "range": "2259.17..2260.91",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 2259.17..2260.91 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter/unfiltered_one_occurrence",
+            "value": 127.16320545326107,
+            "range": "127.12..127.208",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 127.12..127.208 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter/unfiltered_text_miss",
+            "value": 28.552137329235986,
+            "range": "28.5385..28.567",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 28.5385..28.567 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/color_miss_candidates/1",
+            "value": 150.23025066210778,
+            "range": "150.182..150.278",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 150.182..150.278 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/color_miss_candidates/100",
+            "value": 6726.252012029763,
+            "range": "6724.94..6727.73",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 6724.94..6727.73 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/color_miss_candidates/1000",
+            "value": 131806.5267810699,
+            "range": "131792..131821",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 131792..131821 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/color_only_miss/bytes_64_spans_1",
+            "value": 116.80368657949323,
+            "range": "116.628..116.964",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 116.628..116.964 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/color_only_miss/bytes_64_spans_2",
+            "value": 117.8163113925544,
+            "range": "117.763..117.866",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 117.763..117.866 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/color_only_miss/bytes_64_spans_32",
+            "value": 136.64134402185516,
+            "range": "136.492..136.809",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 136.492..136.809 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/color_only_miss/bytes_65536_spans_1",
+            "value": 87544.3561445249,
+            "range": "87536.3..87553.1",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 87536.3..87553.1 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/color_only_miss/bytes_65536_spans_2",
+            "value": 87450.03703807695,
+            "range": "87444.2..87455.8",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 87444.2..87455.8 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/color_only_miss/bytes_65536_spans_32",
+            "value": 87481.00282252106,
+            "range": "87474.1..87488",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 87474.1..87488 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/color_only_miss/bytes_8192_spans_1",
+            "value": 10960.127180190875,
+            "range": "10959.4..10960.9",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 10959.4..10960.9 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/color_only_miss/bytes_8192_spans_2",
+            "value": 10961.31271110447,
+            "range": "10960.7..10962",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 10960.7..10962 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/color_only_miss/bytes_8192_spans_32",
+            "value": 10988.707611761669,
+            "range": "10987.8..10989.6",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 10987.8..10989.6 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/exact/occurrences_1000_spans_1",
+            "value": 38576.439957856484,
+            "range": "38572.6..38580.6",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 38572.6..38580.6 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/exact/occurrences_1000_spans_100",
+            "value": 37317.57949679545,
+            "range": "37313.3..37322.4",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 37313.3..37322.4 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/exact/occurrences_1000_spans_32",
+            "value": 37076.34620713813,
+            "range": "37069.1..37083.7",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 37069.1..37083.7 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/exact/occurrences_100_spans_1",
+            "value": 3880.678093382592,
+            "range": "3879.81..3881.55",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 3879.81..3881.55 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/exact/occurrences_100_spans_100",
+            "value": 4038.81374951913,
+            "range": "4038.12..4039.51",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 4038.12..4039.51 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/exact/occurrences_100_spans_32",
+            "value": 4045.658450137432,
+            "range": "4045.02..4046.31",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 4045.02..4046.31 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/exact/occurrences_10_spans_1",
+            "value": 629.7484896462763,
+            "range": "629.221..630.286",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 629.221..630.286 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/exact/occurrences_10_spans_100",
+            "value": 653.2134431085553,
+            "range": "652.653..653.78",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 652.653..653.78 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/exact/occurrences_10_spans_32",
+            "value": 643.7961930855171,
+            "range": "643.254..644.324",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 643.254..644.324 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/exact/occurrences_1_spans_1",
+            "value": 250.35779104567675,
+            "range": "250.289..250.428",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 250.289..250.428 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/exact/occurrences_1_spans_100",
+            "value": 278.80260229971543,
+            "range": "278.719..278.892",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 278.719..278.892 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/exact/occurrences_1_spans_32",
+            "value": 261.73488535622806,
+            "range": "261.561..261.93",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 261.561..261.93 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/hsv/occurrences_1000_spans_1",
+            "value": 37033.43007722663,
+            "range": "37030.4..37036.6",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 37030.4..37036.6 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/hsv/occurrences_1000_spans_100",
+            "value": 37792.13961808121,
+            "range": "37788.3..37796.1",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 37788.3..37796.1 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/hsv/occurrences_1000_spans_32",
+            "value": 37262.44634002704,
+            "range": "37258.7..37266.5",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 37258.7..37266.5 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/hsv/occurrences_100_spans_1",
+            "value": 3917.671005172159,
+            "range": "3916.35..3919.24",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 3916.35..3919.24 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/hsv/occurrences_100_spans_100",
+            "value": 4021.936764409349,
+            "range": "4020.63..4023.21",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 4020.63..4023.21 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/hsv/occurrences_100_spans_32",
+            "value": 3946.4817411643294,
+            "range": "3946.08..3946.91",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 3946.08..3946.91 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/hsv/occurrences_10_spans_1",
+            "value": 655.9678519360448,
+            "range": "655.447..656.504",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 655.447..656.504 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/hsv/occurrences_10_spans_100",
+            "value": 680.5786285110123,
+            "range": "680.014..681.126",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 680.014..681.126 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/hsv/occurrences_10_spans_32",
+            "value": 671.5903167670923,
+            "range": "671.052..672.156",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 671.052..672.156 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/hsv/occurrences_1_spans_1",
+            "value": 263.2613366277523,
+            "range": "262.46..264.149",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 262.46..264.149 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/hsv/occurrences_1_spans_100",
+            "value": 279.0431554594448,
+            "range": "278.978..279.12",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 278.978..279.12 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_color_filter_scaling/hsv/occurrences_1_spans_32",
+            "value": 259.8021093726086,
+            "range": "259.739..259.864",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 259.739..259.864 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_colored_anti_filter/all_matched_last_qualifies/1",
+            "value": 221.23890569467517,
+            "range": "221.128..221.339",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 221.128..221.339 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_colored_anti_filter/all_matched_last_qualifies/64",
+            "value": 4280.753612421844,
+            "range": "4279.94..4281.67",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 4279.94..4281.67 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_colored_anti_filter/all_matched_last_qualifies/8",
+            "value": 616.2812893145466,
+            "range": "616.146..616.406",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 616.146..616.406 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_colored_anti_filter/equivalent_plain_veto",
+            "value": 76.5597744300498,
+            "range": "76.4914..76.6136",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 76.4914..76.6136 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_colored_anti_filter/one_matched_index_color_miss/1",
+            "value": 317.4485748917213,
+            "range": "317.399..317.497",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 317.399..317.497 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_colored_anti_filter/one_matched_index_color_miss/64",
+            "value": 384.56853776732027,
+            "range": "384.504..384.643",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 384.504..384.643 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_colored_anti_filter/one_matched_index_color_miss/8",
+            "value": 343.68525932542815,
+            "range": "343.628..343.75",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 343.628..343.75 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_colored_anti_filter/prefilter_miss/1",
+            "value": 148.87807843344075,
+            "range": "148.854..148.903",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 148.854..148.903 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_colored_anti_filter/prefilter_miss/64",
+            "value": 149.44512655467545,
+            "range": "149.338..149.562",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 149.338..149.562 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_colored_anti_filter/prefilter_miss/8",
+            "value": 149.74465660053954,
+            "range": "149.721..149.771",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 149.721..149.771 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "engine_mixed_styled_population/styled_entries/0",
+            "value": 2845.6399665628696,
+            "range": "2844.96..2846.41",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 2844.96..2846.41 ns/iter\nThroughput input: {\"Elements\": 57}"
+          },
+          {
+            "name": "engine_mixed_styled_population/styled_entries/1",
+            "value": 2869.1418817565223,
+            "range": "2868.49..2869.77",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 2868.49..2869.77 ns/iter\nThroughput input: {\"Elements\": 57}"
+          },
+          {
+            "name": "engine_mixed_styled_population/styled_entries/100",
+            "value": 2847.2480799954023,
+            "range": "2846.42..2848.28",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 2846.42..2848.28 ns/iter\nThroughput input: {\"Elements\": 57}"
+          },
+          {
+            "name": "engine_scan/mudlet-osc8-docs.log/bytes",
+            "value": 2894.216439771023,
+            "range": "2893.48..2894.96",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 2893.48..2894.96 ns/iter\nThroughput input: {\"BytesDecimal\": 7957}"
+          },
+          {
+            "name": "engine_scan/mudlet-osc8-docs.log/lines",
+            "value": 2898.3574085210976,
+            "range": "2896.99..2899.7",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 2896.99..2899.7 ns/iter\nThroughput input: {\"Elements\": 57}"
+          },
+          {
+            "name": "engine_scan/osc8-features.log/bytes",
+            "value": 29230.388547338836,
+            "range": "29223.6..29237.6",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 29223.6..29237.6 ns/iter\nThroughput input: {\"BytesDecimal\": 31921}"
+          },
+          {
+            "name": "engine_scan/osc8-features.log/lines",
+            "value": 29207.75212585532,
+            "range": "29201.2..29214.6",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 29201.2..29214.6 ns/iter\nThroughput input: {\"Elements\": 135}"
+          },
+          {
+            "name": "engine_scan/synthetic-long-session.log/bytes",
+            "value": 153980308.775,
+            "range": "1.53586e+08..1.54529e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.53586e+08..1.54529e+08 ns/iter\nThroughput input: {\"BytesDecimal\": 16269045}"
+          },
+          {
+            "name": "engine_scan/synthetic-long-session.log/lines",
+            "value": 154910933.75,
+            "range": "1.54723e+08..1.55081e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.54723e+08..1.55081e+08 ns/iter\nThroughput input: {\"Elements\": 300000}"
+          },
+          {
+            "name": "extend_line/at_capacity",
+            "value": 1589.7984408089706,
+            "range": "1572.45..1601.11",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1572.45..1601.11 ns/iter\nThroughput input: {\"Elements\": 57}"
+          },
+          {
+            "name": "extend_line/frag16",
+            "value": 51875.77165873702,
+            "range": "51867.1..51883.1",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 51867.1..51883.1 ns/iter\nThroughput input: {\"Elements\": 57}"
+          },
+          {
+            "name": "extend_line/frag4",
+            "value": 10954.61736212045,
+            "range": "10952.2..10957.2",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 10952.2..10957.2 ns/iter\nThroughput input: {\"Elements\": 57}"
+          },
+          {
+            "name": "extend_line/whole_lines",
+            "value": 643.4476467858274,
+            "range": "641.694..646.135",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 641.694..646.135 ns/iter\nThroughput input: {\"Elements\": 57}"
+          },
+          {
+            "name": "flush_coalesced/J1/W0",
+            "value": 193.29779623265512,
+            "range": "193.226..193.362",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 193.226..193.362 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "flush_coalesced/J1/W64",
+            "value": 5202.711595879556,
+            "range": "5201.56..5203.76",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 5201.56..5203.76 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "flush_coalesced/J1/W8",
+            "value": 762.9814490791592,
+            "range": "762.714..763.221",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 762.714..763.221 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "flush_coalesced/J128/W0",
+            "value": 16869.175900195696,
+            "range": "16864.8..16873.4",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 16864.8..16873.4 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "flush_coalesced/J128/W64",
+            "value": 165347.404170008,
+            "range": "165316..165376",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 165316..165376 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "flush_coalesced/J128/W8",
+            "value": 36514.33517684009,
+            "range": "36504.3..36524.9",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 36504.3..36524.9 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "flush_coalesced/J16/W0",
+            "value": 1856.719768516971,
+            "range": "1856.05..1857.39",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1856.05..1857.39 ns/iter\nThroughput input: {\"Elements\": 16}"
+          },
+          {
+            "name": "flush_coalesced/J16/W64",
+            "value": 25217.9376660403,
+            "range": "25209.4..25226.5",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 25209.4..25226.5 ns/iter\nThroughput input: {\"Elements\": 16}"
+          },
+          {
+            "name": "flush_coalesced/J16/W8",
+            "value": 4734.046140472262,
+            "range": "4732.37..4735.71",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 4732.37..4735.71 ns/iter\nThroughput input: {\"Elements\": 16}"
+          },
+          {
+            "name": "flush_mixed/J1/W64",
+            "value": 5917.190675986519,
+            "range": "5915.06..5919.12",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 5915.06..5919.12 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "flush_mixed/J1/W8",
+            "value": 783.6058712420553,
+            "range": "783.256..783.979",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 783.256..783.979 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "flush_mixed/J128/W64",
+            "value": 493737.492019544,
+            "range": "493519..493994",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 493519..493994 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "flush_mixed/J128/W8",
+            "value": 77984.10918809593,
+            "range": "77963.1..78006.5",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 77963.1..78006.5 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "flush_mixed/J16/W64",
+            "value": 64572.892470389175,
+            "range": "64556.9..64597.3",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 64556.9..64597.3 ns/iter\nThroughput input: {\"Elements\": 16}"
+          },
+          {
+            "name": "flush_mixed/J16/W8",
+            "value": 10029.014384568498,
+            "range": "10026.2..10032.1",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 10026.2..10032.1 ns/iter\nThroughput input: {\"Elements\": 16}"
+          },
+          {
+            "name": "flush_per_write/J1/W0",
+            "value": 196.74441157906338,
+            "range": "196.41..196.951",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 196.41..196.951 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "flush_per_write/J1/W64",
+            "value": 6266.72732907743,
+            "range": "6260.78..6272.78",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 6260.78..6272.78 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "flush_per_write/J1/W8",
+            "value": 810.9584787630968,
+            "range": "810.469..811.432",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 810.469..811.432 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "flush_per_write/J128/W0",
+            "value": 16720.297394613586,
+            "range": "16715.3..16725.4",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 16715.3..16725.4 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "flush_per_write/J128/W64",
+            "value": 819372.122159091,
+            "range": "819219..819559",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 819219..819559 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "flush_per_write/J128/W8",
+            "value": 118582.4269281622,
+            "range": "118565..118598",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 118565..118598 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "flush_per_write/J16/W0",
+            "value": 1919.6347280523582,
+            "range": "1919.14..1920.14",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1919.14..1920.14 ns/iter\nThroughput input: {\"Elements\": 16}"
+          },
+          {
+            "name": "flush_per_write/J16/W64",
+            "value": 101492.48318085857,
+            "range": "101478..101508",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 101478..101508 ns/iter\nThroughput input: {\"Elements\": 16}"
+          },
+          {
+            "name": "flush_per_write/J16/W8",
+            "value": 14840.440842184722,
+            "range": "14834.9..14846.1",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 14834.9..14846.1 ns/iter\nThroughput input: {\"Elements\": 16}"
+          },
+          {
+            "name": "fold/lower",
+            "value": 20.89444284508126,
+            "range": "20.8915..20.8979",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 20.8915..20.8979 ns/iter"
+          },
+          {
+            "name": "fold/mixed",
+            "value": 20.897820396312387,
+            "range": "20.8961..20.8997",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 20.8961..20.8997 ns/iter"
+          },
+          {
+            "name": "follow/find_room_by_external_id/100k",
+            "value": 91.72387258712932,
+            "range": "91.7112..91.7376",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 91.7112..91.7376 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "follow/find_room_by_external_id/10k",
+            "value": 91.18457165247489,
+            "range": "91.1702..91.199",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 91.1702..91.199 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "frame_proxy/10k",
+            "value": 189752.10605035696,
+            "range": "189239..190365",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 189239..190365 ns/iter\nThroughput input: {\"Elements\": 32440}"
+          },
+          {
+            "name": "identification/by_title_and_description/10k",
+            "value": 15296.234237267388,
+            "range": "15294.2..15298.7",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 15294.2..15298.7 ns/iter\nThroughput input: {\"Elements\": 44}"
+          },
+          {
+            "name": "image_ensure_keyed_hit/N1",
+            "value": 66.89434957203555,
+            "range": "66.868..66.9217",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 66.868..66.9217 ns/iter"
+          },
+          {
+            "name": "image_ensure_keyed_hit/N64",
+            "value": 69.42297449635616,
+            "range": "69.409..69.437",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 69.409..69.437 ns/iter"
+          },
+          {
+            "name": "image_memo_key/data_2mb",
+            "value": 3739.6548389604377,
+            "range": "3739.2..3740.16",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 3739.2..3740.16 ns/iter"
+          },
+          {
+            "name": "image_memo_key/inline_34b",
+            "value": 8.452688393666756,
+            "range": "8.45165..8.45387",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 8.45165..8.45387 ns/iter"
+          },
+          {
+            "name": "image_resolve_cold/data_2mb",
+            "value": 1071969.1616941493,
+            "range": "1.07182e+06..1.07212e+06",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 1.07182e+06..1.07212e+06 ns/iter"
+          },
+          {
+            "name": "image_resolve_cold/https",
+            "value": 164.74672064953182,
+            "range": "164.642..164.83",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 164.642..164.83 ns/iter"
+          },
+          {
+            "name": "image_resolve_cold/relative",
+            "value": 195.566939647132,
+            "range": "195.515..195.626",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 195.515..195.626 ns/iter"
+          },
+          {
+            "name": "image_state_read",
+            "value": 42.77819623098604,
+            "range": "42.7726..42.7849",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 42.7726..42.7849 ns/iter"
+          },
+          {
+            "name": "ingest_pipeline/ansi_heavy",
+            "value": 336246042.75,
+            "range": "3.35906e+08..3.36573e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 3.35906e+08..3.36573e+08 ns/iter\nThroughput input: {\"Bytes\": 35014271}"
+          },
+          {
+            "name": "ingest_pipeline/ansi_heavy/no_raw",
+            "value": 290352765,
+            "range": "2.90069e+08..2.90638e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 2.90069e+08..2.90638e+08 ns/iter\nThroughput input: {\"Bytes\": 35014271}"
+          },
+          {
+            "name": "ingest_pipeline/ansi_light",
+            "value": 173754467.26666662,
+            "range": "1.73511e+08..1.74043e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.73511e+08..1.74043e+08 ns/iter\nThroughput input: {\"Bytes\": 19876170}"
+          },
+          {
+            "name": "ingest_pipeline/ansi_light/no_raw",
+            "value": 137273649.7,
+            "range": "1.37142e+08..1.3739e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.37142e+08..1.3739e+08 ns/iter\nThroughput input: {\"Bytes\": 19876170}"
+          },
+          {
+            "name": "ingest_pipeline/iac_dense",
+            "value": 289620873.5,
+            "range": "2.89167e+08..2.90058e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 2.89167e+08..2.90058e+08 ns/iter\nThroughput input: {\"Bytes\": 20722866}"
+          },
+          {
+            "name": "ingest_pipeline/iac_dense/no_raw",
+            "value": 236255044.5666667,
+            "range": "2.35836e+08..2.36672e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 2.35836e+08..2.36672e+08 ns/iter\nThroughput input: {\"Bytes\": 20722866}"
+          },
+          {
+            "name": "ingest_scaling/encoded_c1/no_raw/1024",
+            "value": 9441.465183044264,
+            "range": "9440.3..9443.02",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 9440.3..9443.02 ns/iter\nThroughput input: {\"Bytes\": 1025}"
+          },
+          {
+            "name": "ingest_scaling/encoded_c1/no_raw/16384",
+            "value": 150040.52442530624,
+            "range": "150012..150075",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 150012..150075 ns/iter\nThroughput input: {\"Bytes\": 16385}"
+          },
+          {
+            "name": "ingest_scaling/encoded_c1/no_raw/4096",
+            "value": 36834.44539978418,
+            "range": "36830.4..36840",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 36830.4..36840 ns/iter\nThroughput input: {\"Bytes\": 4097}"
+          },
+          {
+            "name": "ingest_scaling/encoded_c1/no_raw/65536",
+            "value": 591629.0293702728,
+            "range": "591401..591878",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 591401..591878 ns/iter\nThroughput input: {\"Bytes\": 65537}"
+          },
+          {
+            "name": "ingest_scaling/encoded_c1/raw/1024",
+            "value": 10202.307855182464,
+            "range": "10200.6..10204.4",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 10200.6..10204.4 ns/iter\nThroughput input: {\"Bytes\": 1025}"
+          },
+          {
+            "name": "ingest_scaling/encoded_c1/raw/16384",
+            "value": 152629.24608565253,
+            "range": "152596..152665",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 152596..152665 ns/iter\nThroughput input: {\"Bytes\": 16385}"
+          },
+          {
+            "name": "ingest_scaling/encoded_c1/raw/4096",
+            "value": 39299.95787358862,
+            "range": "39294.7..39305.4",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 39294.7..39305.4 ns/iter\nThroughput input: {\"Bytes\": 4097}"
+          },
+          {
+            "name": "ingest_scaling/encoded_c1/raw/65536",
+            "value": 623892.490043554,
+            "range": "623719..624166",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 623719..624166 ns/iter\nThroughput input: {\"Bytes\": 65537}"
+          },
+          {
+            "name": "ingest_scaling/invalid/no_raw/1024",
+            "value": 3758.3949267081703,
+            "range": "3757.27..3759.76",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 3757.27..3759.76 ns/iter\nThroughput input: {\"Bytes\": 1025}"
+          },
+          {
+            "name": "ingest_scaling/invalid/no_raw/16384",
+            "value": 55553.34871128985,
+            "range": "55538.3..55570.5",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 55538.3..55570.5 ns/iter\nThroughput input: {\"Bytes\": 16385}"
+          },
+          {
+            "name": "ingest_scaling/invalid/no_raw/4096",
+            "value": 14164.038570931403,
+            "range": "14156.3..14172.8",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 14156.3..14172.8 ns/iter\nThroughput input: {\"Bytes\": 4097}"
+          },
+          {
+            "name": "ingest_scaling/invalid/no_raw/65536",
+            "value": 221552.91218221706,
+            "range": "221527..221584",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 221527..221584 ns/iter\nThroughput input: {\"Bytes\": 65537}"
+          },
+          {
+            "name": "ingest_scaling/invalid/raw/1024",
+            "value": 6276.46423901152,
+            "range": "6273.96..6279.07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 6273.96..6279.07 ns/iter\nThroughput input: {\"Bytes\": 1025}"
+          },
+          {
+            "name": "ingest_scaling/invalid/raw/16384",
+            "value": 94328.26738923855,
+            "range": "94313.3..94348.5",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 94313.3..94348.5 ns/iter\nThroughput input: {\"Bytes\": 16385}"
+          },
+          {
+            "name": "ingest_scaling/invalid/raw/4096",
+            "value": 23872.931064862772,
+            "range": "23849.3..23887.6",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 23849.3..23887.6 ns/iter\nThroughput input: {\"Bytes\": 4097}"
+          },
+          {
+            "name": "ingest_scaling/invalid/raw/65536",
+            "value": 377113.3754845383,
+            "range": "377037..377194",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 377037..377194 ns/iter\nThroughput input: {\"Bytes\": 65537}"
+          },
+          {
+            "name": "ingest_scaling/mixed_invalid/no_raw/1024",
+            "value": 7645.60508989547,
+            "range": "7644.1..7646.99",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 7644.1..7646.99 ns/iter\nThroughput input: {\"Bytes\": 1025}"
+          },
+          {
+            "name": "ingest_scaling/mixed_invalid/no_raw/16384",
+            "value": 118786.25401043563,
+            "range": "118770..118803",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 118770..118803 ns/iter\nThroughput input: {\"Bytes\": 16385}"
+          },
+          {
+            "name": "ingest_scaling/mixed_invalid/no_raw/4096",
+            "value": 29754.419645738995,
+            "range": "29747.7..29760.3",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 29747.7..29760.3 ns/iter\nThroughput input: {\"Bytes\": 4097}"
+          },
+          {
+            "name": "ingest_scaling/mixed_invalid/no_raw/65536",
+            "value": 481218.280543554,
+            "range": "481148..481313",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 481148..481313 ns/iter\nThroughput input: {\"Bytes\": 65537}"
+          },
+          {
+            "name": "ingest_scaling/mixed_invalid/raw/1024",
+            "value": 10093.504101095537,
+            "range": "10092.2..10094.9",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 10092.2..10094.9 ns/iter\nThroughput input: {\"Bytes\": 1025}"
+          },
+          {
+            "name": "ingest_scaling/mixed_invalid/raw/16384",
+            "value": 163391.25942198464,
+            "range": "163352..163439",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 163352..163439 ns/iter\nThroughput input: {\"Bytes\": 16385}"
+          },
+          {
+            "name": "ingest_scaling/mixed_invalid/raw/4096",
+            "value": 40006.03133311861,
+            "range": "39999.1..40013.1",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 39999.1..40013.1 ns/iter\nThroughput input: {\"Bytes\": 4097}"
+          },
+          {
+            "name": "ingest_scaling/mixed_invalid/raw/65536",
+            "value": 638790.7683385293,
+            "range": "638630..638945",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 638630..638945 ns/iter\nThroughput input: {\"Bytes\": 65537}"
+          },
+          {
+            "name": "ingest_scaling/plain/no_raw/1024",
+            "value": 368.4358906604788,
+            "range": "368.331..368.577",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 368.331..368.577 ns/iter\nThroughput input: {\"Bytes\": 1025}"
+          },
+          {
+            "name": "ingest_scaling/plain/no_raw/16384",
+            "value": 1747.9170611381774,
+            "range": "1747.59..1748.19",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 1747.59..1748.19 ns/iter\nThroughput input: {\"Bytes\": 16385}"
+          },
+          {
+            "name": "ingest_scaling/plain/no_raw/4096",
+            "value": 676.4513362654417,
+            "range": "676.254..676.612",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 676.254..676.612 ns/iter\nThroughput input: {\"Bytes\": 4097}"
+          },
+          {
+            "name": "ingest_scaling/plain/no_raw/65536",
+            "value": 6214.396282465598,
+            "range": "6212.87..6216.22",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 6212.87..6216.22 ns/iter\nThroughput input: {\"Bytes\": 65537}"
+          },
+          {
+            "name": "ingest_scaling/plain/raw/1024",
+            "value": 393.40680116985203,
+            "range": "393.336..393.514",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 393.336..393.514 ns/iter\nThroughput input: {\"Bytes\": 1025}"
+          },
+          {
+            "name": "ingest_scaling/plain/raw/16384",
+            "value": 2032.320017448364,
+            "range": "2031.95..2032.7",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 2031.95..2032.7 ns/iter\nThroughput input: {\"Bytes\": 16385}"
+          },
+          {
+            "name": "ingest_scaling/plain/raw/4096",
+            "value": 801.5664076499922,
+            "range": "801.424..801.683",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 801.424..801.683 ns/iter\nThroughput input: {\"Bytes\": 4097}"
+          },
+          {
+            "name": "ingest_scaling/plain/raw/65536",
+            "value": 7174.283595802039,
+            "range": "7173.44..7175.12",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 7173.44..7175.12 ns/iter\nThroughput input: {\"Bytes\": 65537}"
+          },
+          {
+            "name": "ingest_scaling/unicode/no_raw/1024",
+            "value": 428.9223024917215,
+            "range": "428.771..429.066",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 428.771..429.066 ns/iter\nThroughput input: {\"Bytes\": 1021}"
+          },
+          {
+            "name": "ingest_scaling/unicode/no_raw/16384",
+            "value": 2564.573542272521,
+            "range": "2564.13..2564.91",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 2564.13..2564.91 ns/iter\nThroughput input: {\"Bytes\": 16381}"
+          },
+          {
+            "name": "ingest_scaling/unicode/no_raw/4096",
+            "value": 880.3129728833561,
+            "range": "880.075..880.568",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 880.075..880.568 ns/iter\nThroughput input: {\"Bytes\": 4093}"
+          },
+          {
+            "name": "ingest_scaling/unicode/no_raw/65536",
+            "value": 9354.368981895197,
+            "range": "9353.47..9355.38",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 9353.47..9355.38 ns/iter\nThroughput input: {\"Bytes\": 65533}"
+          },
+          {
+            "name": "ingest_scaling/unicode/raw/1024",
+            "value": 454.24742108809403,
+            "range": "454.131..454.382",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 454.131..454.382 ns/iter\nThroughput input: {\"Bytes\": 1021}"
+          },
+          {
+            "name": "ingest_scaling/unicode/raw/16384",
+            "value": 2806.933373836592,
+            "range": "2806.48..2807.27",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 2806.48..2807.27 ns/iter\nThroughput input: {\"Bytes\": 16381}"
+          },
+          {
+            "name": "ingest_scaling/unicode/raw/4096",
+            "value": 1039.8916732148873,
+            "range": "1039.62..1040.19",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 1039.62..1040.19 ns/iter\nThroughput input: {\"Bytes\": 4093}"
+          },
+          {
+            "name": "ingest_scaling/unicode/raw/65536",
+            "value": 10350.364430869082,
+            "range": "10348..10351.9",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 10348..10351.9 ns/iter\nThroughput input: {\"Bytes\": 65533}"
+          },
+          {
+            "name": "interop_delivery/emit_cross_isolate/S1",
+            "value": 103433.61541314652,
+            "range": "103024..103846",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 103024..103846 ns/iter\nThroughput input: {\"Elements\": 32}"
+          },
+          {
+            "name": "interop_delivery/emit_fanout/S1",
+            "value": 110377.51659668509,
+            "range": "110192..110549",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 110192..110549 ns/iter\nThroughput input: {\"Elements\": 32}"
+          },
+          {
+            "name": "interop_delivery/emit_fanout/S64",
+            "value": 3317846.070198675,
+            "range": "3.3148e+06..3.32126e+06",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 3.3148e+06..3.32126e+06 ns/iter\nThroughput input: {\"Elements\": 2048}"
+          },
+          {
+            "name": "interop_delivery/emit_fanout/S8",
+            "value": 460954.5335190344,
+            "range": "460380..461582",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 460380..461582 ns/iter\nThroughput input: {\"Elements\": 256}"
+          },
+          {
+            "name": "interop_delivery/emit_payload/P16k",
+            "value": 766070.1233128834,
+            "range": "765272..766930",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 765272..766930 ns/iter\nThroughput input: {\"Elements\": 256}"
+          },
+          {
+            "name": "interop_delivery/emit_payload/P64",
+            "value": 429726.1536543422,
+            "range": "429189..430228",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 429189..430228 ns/iter\nThroughput input: {\"Elements\": 256}"
+          },
+          {
+            "name": "interop_delivery/watch_coalesced/W64",
+            "value": 1195422.0119331744,
+            "range": "1.19465e+06..1.19613e+06",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.19465e+06..1.19613e+06 ns/iter\nThroughput input: {\"Elements\": 1024}"
+          },
+          {
+            "name": "interop_delivery/watch_coalesced/W8",
+            "value": 187415.75773118684,
+            "range": "187266..187566",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 187266..187566 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "interop_delivery/watch_per_write/W8",
+            "value": 283940.98574673483,
+            "range": "283767..284140",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 283767..284140 ns/iter\nThroughput input: {\"Elements\": 256}"
+          },
+          {
+            "name": "interop_ops/package/emit128",
+            "value": 156457.6294484263,
+            "range": "155986..156913",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 155986..156913 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "interop_ops/package/get128",
+            "value": 63153.18802547771,
+            "range": "62784.6..63551",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 62784.6..63551 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "interop_ops/package/set128",
+            "value": 142922.97310344828,
+            "range": "142794..143046",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 142794..143046 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "interop_ops/package/set_per_turn64",
+            "value": 440903.43562005286,
+            "range": "440400..441432",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 440400..441432 ns/iter\nThroughput input: {\"Elements\": 64}"
+          },
+          {
+            "name": "interop_ops/user/emit128",
+            "value": 155644.88602552135,
+            "range": "155363..155917",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 155363..155917 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "interop_ops/user/get128",
+            "value": 59255.73501872659,
+            "range": "58653..59938",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 58653..59938 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "interop_ops/user/set128",
+            "value": 93689.97796927688,
+            "range": "93106.1..94284.9",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 93106.1..94284.9 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "interop_ops/user/set_per_turn64",
+            "value": 386629.89791505795,
+            "range": "386288..386955",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 386288..386955 ns/iter\nThroughput input: {\"Elements\": 64}"
+          },
+          {
+            "name": "interop_read/keys_32k",
+            "value": 66148.45802885263,
+            "range": "65912.2..66354.6",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 65912.2..66354.6 ns/iter\nThroughput input: {\"Elements\": 32}"
+          },
+          {
+            "name": "interop_read/materialize_32k",
+            "value": 10521117.052083332,
+            "range": "1.05139e+07..1.05302e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.05139e+07..1.05302e+07 ns/iter\nThroughput input: {\"Elements\": 8}"
+          },
+          {
+            "name": "interop_read/value_leaf/1k",
+            "value": 55701.06806638449,
+            "range": "55634.4..55765.5",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 55634.4..55765.5 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "interop_read/value_leaf/1m",
+            "value": 54347.16336471103,
+            "range": "54151.5..54590",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 54151.5..54590 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "interop_read/value_leaf/depth1",
+            "value": 54934.39745039352,
+            "range": "54722.6..55147.6",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 54722.6..55147.6 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "interop_read/value_leaf/depth4",
+            "value": 53125.021143035614,
+            "range": "52611.5..53514",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 52611.5..53514 ns/iter\nThroughput input: {\"Elements\": 32}"
+          },
+          {
+            "name": "line_operations/replace_and_highlight",
+            "value": 10994.115565908894,
+            "range": "10992.7..10995.7",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 10992.7..10995.7 ns/iter\nThroughput input: {\"Elements\": 88}"
+          },
+          {
+            "name": "local_save/metadata/10000_rooms/5000_touched",
+            "value": 125021325.275,
+            "range": "1.2499e+08..1.25047e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.2499e+08..1.25047e+08 ns/iter"
+          },
+          {
+            "name": "local_save/metadata/10000_rooms/500_touched",
+            "value": 17836579.92222222,
+            "range": "1.78308e+07..1.78422e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.78308e+07..1.78422e+07 ns/iter"
+          },
+          {
+            "name": "local_save/metadata/1000_rooms/500_touched",
+            "value": 17991323.711111113,
+            "range": "1.79886e+07..1.79945e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.79886e+07..1.79945e+07 ns/iter"
+          },
+          {
+            "name": "local_save/metadata/50000_rooms/500_touched",
+            "value": 17646232.45405405,
+            "range": "1.76409e+07..1.76519e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.76409e+07..1.76519e+07 ns/iter"
+          },
+          {
+            "name": "local_save/room/10000_rooms/5000_touched",
+            "value": 126406185.35,
+            "range": "1.26286e+08..1.26531e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.26286e+08..1.26531e+08 ns/iter"
+          },
+          {
+            "name": "local_save/room/10000_rooms/500_touched",
+            "value": 37269174.057142854,
+            "range": "3.70682e+07..3.74931e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 3.70682e+07..3.74931e+07 ns/iter"
+          },
+          {
+            "name": "local_save/room/1000_rooms/500_touched",
+            "value": 35963495.85333333,
+            "range": "3.57532e+07..3.61766e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 3.57532e+07..3.61766e+07 ns/iter"
+          },
+          {
+            "name": "local_save/room/50000_rooms/500_touched",
+            "value": 42092938.58461538,
+            "range": "4.19035e+07..4.231e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 4.19035e+07..4.231e+07 ns/iter"
+          },
+          {
+            "name": "path_parse/bracket",
+            "value": 74.75692016975692,
+            "range": "74.7465..74.7671",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 74.7465..74.7671 ns/iter"
+          },
+          {
+            "name": "path_parse/depth1",
+            "value": 47.93161547652954,
+            "range": "47.9238..47.9397",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 47.9238..47.9397 ns/iter"
+          },
+          {
+            "name": "path_parse/depth4",
+            "value": 87.70584247931008,
+            "range": "87.6585..87.7463",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 87.6585..87.7463 ns/iter"
+          },
+          {
+            "name": "pathfinding/nearest_tag_hit/10k",
+            "value": 669307.6203230148,
+            "range": "668722..669871",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 668722..669871 ns/iter"
+          },
+          {
+            "name": "pathfinding/nearest_tag_hit/50k",
+            "value": 573924.8632,
+            "range": "573553..574308",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 573553..574308 ns/iter"
+          },
+          {
+            "name": "pathfinding/nearest_tag_miss/10k",
+            "value": 3961255.0420634924,
+            "range": "3.95998e+06..3.96252e+06",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 3.95998e+06..3.96252e+06 ns/iter"
+          },
+          {
+            "name": "pathfinding/nearest_tag_miss/50k",
+            "value": 34430302.760000005,
+            "range": "3.44085e+07..3.44552e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 3.44085e+07..3.44552e+07 ns/iter"
+          },
+          {
+            "name": "pathfinding/path_across/10k",
+            "value": 3597843.4557142854,
+            "range": "3.59001e+06..3.60536e+06",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 3.59001e+06..3.60536e+06 ns/iter"
+          },
+          {
+            "name": "pathfinding/path_across/50k",
+            "value": 23441676.93181818,
+            "range": "2.32153e+07..2.36387e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 2.32153e+07..2.36387e+07 ns/iter"
+          },
+          {
+            "name": "per_emit_composite/package",
+            "value": 451.95488745008316,
+            "range": "451.919..451.992",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 451.919..451.992 ns/iter"
+          },
+          {
+            "name": "per_set_composite/package",
+            "value": 367.2456969456097,
+            "range": "367.077..367.404",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 367.077..367.404 ns/iter"
+          },
+          {
+            "name": "per_set_composite/user",
+            "value": 133.75265379412505,
+            "range": "133.735..133.772",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 133.735..133.772 ns/iter"
+          },
+          {
+            "name": "procedures/post_cross_isolate",
+            "value": 358139.731113498,
+            "range": "357838..358437",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 357838..358437 ns/iter\nThroughput input: {\"Elements\": 128}"
+          },
+          {
+            "name": "procedures/triggers",
+            "value": 341884.32087611227,
+            "range": "341715..342052",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 341715..342052 ns/iter\nThroughput input: {\"Elements\": 500}"
+          },
+          {
+            "name": "procedures/triggers_after_call",
+            "value": 341882.67883760686,
+            "range": "341751..342009",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 341751..342009 ns/iter\nThroughput input: {\"Elements\": 500}"
+          },
+          {
+            "name": "procedures/triggers_after_wait",
+            "value": 341913.8656410256,
+            "range": "341793..342030",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 341793..342030 ns/iter\nThroughput input: {\"Elements\": 500}"
+          },
+          {
+            "name": "procedures/triggers_while_call_waits",
+            "value": 341850.2324102564,
+            "range": "341723..341972",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 341723..341972 ns/iter\nThroughput input: {\"Elements\": 500}"
+          },
+          {
+            "name": "producer_parse/package",
+            "value": 46.007965987932046,
+            "range": "46.0025..46.0141",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 46.0025..46.0141 ns/iter"
+          },
+          {
+            "name": "producer_parse/user",
+            "value": 3.8932116330014996,
+            "range": "3.89098..3.89549",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 3.89098..3.89549 ns/iter"
+          },
+          {
+            "name": "rebuild/room_connections/10k",
+            "value": 110218928.16666667,
+            "range": "1.08981e+08..1.11319e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.08981e+08..1.11319e+08 ns/iter\nThroughput input: {\"Elements\": 10000}"
+          },
+          {
+            "name": "rebuild/room_connections/1k",
+            "value": 14480349.130555555,
+            "range": "1.43807e+07..1.4573e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.43807e+07..1.4573e+07 ns/iter\nThroughput input: {\"Elements\": 1000}"
+          },
+          {
+            "name": "rebuild/room_connections/50k",
+            "value": 841790165.5,
+            "range": "8.32063e+08..8.51405e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 8.32063e+08..8.51405e+08 ns/iter\nThroughput input: {\"Elements\": 50000}"
+          },
+          {
+            "name": "scan_literals/aho_corasick_leftmost",
+            "value": 16373808.487012986,
+            "range": "1.63405e+07..1.63918e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 1.63405e+07..1.63918e+07 ns/iter\nThroughput input: {\"Bytes\": 16269045}"
+          },
+          {
+            "name": "scan_literals/aho_corasick_overlapping",
+            "value": 17254658.287012987,
+            "range": "1.72489e+07..1.72595e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 1.72489e+07..1.72595e+07 ns/iter\nThroughput input: {\"Bytes\": 16269045}"
+          },
+          {
+            "name": "scan_literals/regex_filtered",
+            "value": 200799660.3,
+            "range": "2.00703e+08..2.009e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 2.00703e+08..2.009e+08 ns/iter\nThroughput input: {\"Bytes\": 16269045}"
+          },
+          {
+            "name": "scan_literals/regex_set_current",
+            "value": 31715698053.1,
+            "range": "3.17085e+10..3.1723e+10",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 3.17085e+10..3.1723e+10 ns/iter\nThroughput input: {\"Bytes\": 1084294}"
+          },
+          {
+            "name": "scan_literals/tiered",
+            "value": 53100676.21428572,
+            "range": "5.30532e+07..5.31245e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 5.30532e+07..5.31245e+07 ns/iter\nThroughput input: {\"Bytes\": 16269045}"
+          },
+          {
+            "name": "scan_mixed/regex_filtered",
+            "value": 296410270,
+            "range": "2.96309e+08..2.96516e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 2.96309e+08..2.96516e+08 ns/iter\nThroughput input: {\"Bytes\": 16269045}"
+          },
+          {
+            "name": "scan_mixed/regex_set_current",
+            "value": 31906089181.2,
+            "range": "3.18641e+10..3.1947e+10",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 3.18641e+10..3.1947e+10 ns/iter\nThroughput input: {\"Bytes\": 1084294}"
+          },
+          {
+            "name": "scan_mixed/tiered",
+            "value": 140117562.7038961,
+            "range": "1.39924e+08..1.40209e+08",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 1.39924e+08..1.40209e+08 ns/iter\nThroughput input: {\"Bytes\": 16269045}"
+          },
+          {
+            "name": "script_dispatch/baseline",
+            "value": 175546.45594233475,
+            "range": "175328..175767",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 175328..175767 ns/iter\nThroughput input: {\"Elements\": 500}"
+          },
+          {
+            "name": "script_dispatch/fire0",
+            "value": 408540.81576797384,
+            "range": "408152..408954",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 408152..408954 ns/iter\nThroughput input: {\"Elements\": 500}"
+          },
+          {
+            "name": "script_dispatch/fire20",
+            "value": 454812.683,
+            "range": "453634..456870",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 453634..456870 ns/iter\nThroughput input: {\"Elements\": 500}"
+          },
+          {
+            "name": "script_dispatch/fire5",
+            "value": 427006.1534129693,
+            "range": "426865..427148",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 426865..427148 ns/iter\nThroughput input: {\"Elements\": 500}"
+          },
+          {
+            "name": "sgr/process/bold_color",
+            "value": 9.03287225911737,
+            "range": "9.03217..9.03365",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 9.03217..9.03365 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "sgr/process/color_256",
+            "value": 11.10789628900315,
+            "range": "11.1056..11.1104",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 11.1056..11.1104 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "sgr/process/reset",
+            "value": 7.264255228382451,
+            "range": "7.26178..7.2668",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 7.26178..7.2668 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "sgr/process/simple_color",
+            "value": 7.644508773319028,
+            "range": "7.6437..7.64547",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 7.6437..7.64547 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "sgr/process/truecolor",
+            "value": 12.810737318163637,
+            "range": "12.803..12.8195",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 12.803..12.8195 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "spatial_query/connections/viewport_full/10k",
+            "value": 87489.3496578347,
+            "range": "87437.7..87534.3",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 87437.7..87534.3 ns/iter\nThroughput input: {\"Elements\": 19802}"
+          },
+          {
+            "name": "spatial_query/connections/viewport_full/50k",
+            "value": 472872.57763033174,
+            "range": "472752..472989",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 472752..472989 ns/iter\nThroughput input: {\"Elements\": 99557}"
+          },
+          {
+            "name": "spatial_query/connections/viewport_medium/10k",
+            "value": 19799.704189522217,
+            "range": "19785.3..19813.9",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 19785.3..19813.9 ns/iter\nThroughput input: {\"Elements\": 4418}"
+          },
+          {
+            "name": "spatial_query/connections/viewport_medium/50k",
+            "value": 101139.79599032842,
+            "range": "101092..101183",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 101092..101183 ns/iter\nThroughput input: {\"Elements\": 21025}"
+          },
+          {
+            "name": "spatial_query/connections/viewport_small/10k",
+            "value": 3067.6026923483573,
+            "range": "3062.4..3073.36",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 3062.4..3073.36 ns/iter\nThroughput input: {\"Elements\": 578}"
+          },
+          {
+            "name": "spatial_query/connections/viewport_small/50k",
+            "value": 11048.456295534797,
+            "range": "11036..11062.4",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 11036..11062.4 ns/iter\nThroughput input: {\"Elements\": 2359}"
+          },
+          {
+            "name": "spatial_query/rooms/viewport_full/10k",
+            "value": 41993.83287901734,
+            "range": "41978..42009.6",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 41978..42009.6 ns/iter\nThroughput input: {\"Elements\": 10000}"
+          },
+          {
+            "name": "spatial_query/rooms/viewport_full/50k",
+            "value": 226325.2158658205,
+            "range": "226294..226361",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 226294..226361 ns/iter\nThroughput input: {\"Elements\": 50000}"
+          },
+          {
+            "name": "spatial_query/rooms/viewport_medium/10k",
+            "value": 9535.359429601642,
+            "range": "9511.49..9558.76",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 9511.49..9558.76 ns/iter\nThroughput input: {\"Elements\": 2070}"
+          },
+          {
+            "name": "spatial_query/rooms/viewport_medium/50k",
+            "value": 44807.30637171319,
+            "range": "44787.7..44826",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 44787.7..44826 ns/iter\nThroughput input: {\"Elements\": 10306}"
+          },
+          {
+            "name": "spatial_query/rooms/viewport_small/10k",
+            "value": 1207.4504953964145,
+            "range": "1204.73..1210.41",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1204.73..1210.41 ns/iter\nThroughput input: {\"Elements\": 240}"
+          },
+          {
+            "name": "spatial_query/rooms/viewport_small/50k",
+            "value": 5241.356467421024,
+            "range": "5229.01..5252.28",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 5229.01..5252.28 ns/iter\nThroughput input: {\"Elements\": 1146}"
+          },
+          {
+            "name": "styled_line/new_no_raw/long_plain",
+            "value": 21.425363432649355,
+            "range": "21.4209..21.4299",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 21.4209..21.4299 ns/iter\nThroughput input: {\"Bytes\": 200}"
+          },
+          {
+            "name": "styled_line/new_no_raw/long_styled",
+            "value": 23.02514108037762,
+            "range": "23.0185..23.0322",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 23.0185..23.0322 ns/iter\nThroughput input: {\"Bytes\": 200}"
+          },
+          {
+            "name": "styled_line/new_no_raw/short_plain",
+            "value": 20.46880161788904,
+            "range": "20.4645..20.4731",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 20.4645..20.4731 ns/iter\nThroughput input: {\"Bytes\": 40}"
+          },
+          {
+            "name": "styled_line/new_with_raw/long_plain",
+            "value": 146.7621105910714,
+            "range": "146.649..146.855",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 146.649..146.855 ns/iter\nThroughput input: {\"Bytes\": 400}"
+          },
+          {
+            "name": "styled_line/new_with_raw/long_styled",
+            "value": 174.43859105136136,
+            "range": "174.409..174.47",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 174.409..174.47 ns/iter\nThroughput input: {\"Bytes\": 464}"
+          },
+          {
+            "name": "styled_line/new_with_raw/short_plain",
+            "value": 38.6288039111324,
+            "range": "38.6133..38.6445",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 38.6133..38.6445 ns/iter\nThroughput input: {\"Bytes\": 80}"
+          },
+          {
+            "name": "styled_line/new_with_raw_text/long_plain",
+            "value": 29.353549194288085,
+            "range": "29.3442..29.364",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 29.3442..29.364 ns/iter\nThroughput input: {\"Bytes\": 400}"
+          },
+          {
+            "name": "styled_line/new_with_raw_text/long_styled",
+            "value": 34.182407580984375,
+            "range": "34.1594..34.2082",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 34.1594..34.2082 ns/iter\nThroughput input: {\"Bytes\": 464}"
+          },
+          {
+            "name": "styled_line/new_with_raw_text/short_plain",
+            "value": 26.65583338888729,
+            "range": "26.6478..26.6647",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 26.6478..26.6647 ns/iter\nThroughput input: {\"Bytes\": 80}"
+          },
+          {
+            "name": "telnet_receive/ansi_light",
+            "value": 281737.0314991578,
+            "range": "281629..281842",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 281629..281842 ns/iter\nThroughput input: {\"Bytes\": 19876170}"
+          },
+          {
+            "name": "telnet_receive/iac_dense",
+            "value": 4305434.259829059,
+            "range": "4.30452e+06..4.30632e+06",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 4.30452e+06..4.30632e+06 ns/iter\nThroughput input: {\"Bytes\": 20722866}"
+          },
+          {
+            "name": "to_spans/by_span_count/1",
+            "value": 72.93045443309366,
+            "range": "72.9205..72.9413",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 72.9205..72.9413 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "to_spans/by_span_count/32",
+            "value": 4693.096258396442,
+            "range": "4692.46..4693.75",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 4692.46..4693.75 ns/iter\nThroughput input: {\"Elements\": 32}"
+          },
+          {
+            "name": "to_spans/by_span_count/8",
+            "value": 1250.8249154984196,
+            "range": "1250.2..1251.47",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 1250.2..1251.47 ns/iter\nThroughput input: {\"Elements\": 8}"
+          },
+          {
+            "name": "tree_churn/inner",
+            "value": 1730617.4148662628,
+            "range": "1.72958e+06..1.73156e+06",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 1.72958e+06..1.73156e+06 ns/iter"
+          },
+          {
+            "name": "tree_churn/top_level",
+            "value": 3011044.4558823532,
+            "range": "3.00984e+06..3.01223e+06",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 3.00984e+06..3.01223e+06 ns/iter"
+          },
+          {
+            "name": "tree_deep/2",
+            "value": 435.2303433571446,
+            "range": "435.126..435.355",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 435.126..435.355 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "tree_deep/8",
+            "value": 7889.811770004292,
+            "range": "7889.01..7890.74",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 7889.01..7890.74 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "tree_gates/2000x3/closed",
+            "value": 17.335937014639125,
+            "range": "17.33..17.3429",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 17.33..17.3429 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "tree_gates/2000x3/matching",
+            "value": 157248.53628364543,
+            "range": "157222..157277",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 157222..157277 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "tree_gates/200x3/closed",
+            "value": 17.230176977269124,
+            "range": "17.2264..17.2343",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 17.2264..17.2343 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "tree_gates/200x3/matching",
+            "value": 702.4980048446273,
+            "range": "702.404..702.599",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 702.404..702.599 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "tree_unlimited/20_outers_1000_lines",
+            "value": 1387800.8906871583,
+            "range": "1.38753e+06..1.38808e+06",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 1.38753e+06..1.38808e+06 ns/iter\nThroughput input: {\"Elements\": 1000}"
+          },
+          {
+            "name": "tree_watching/1",
+            "value": 48.59374420935972,
+            "range": "48.5714..48.6146",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 48.5714..48.6146 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "tree_watching/50",
+            "value": 3573.8173096823834,
+            "range": "2735.41..4525.99",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 2735.41..4525.99 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "tree_wide/10",
+            "value": 425.7456622534465,
+            "range": "425.691..425.802",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 425.691..425.802 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "tree_wide/100",
+            "value": 471.71883578347354,
+            "range": "470.487..472.652",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 470.487..472.652 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "tree_wide/1000",
+            "value": 1145.2768042876457,
+            "range": "1144.89..1145.7",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: slope\nSampling: Linear\n95% CI: 1144.89..1145.7 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "trigger_verbs/empty",
+            "value": 357827.0271948608,
+            "range": "357580..358014",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 357580..358014 ns/iter\nThroughput input: {\"Elements\": 500}"
+          },
+          {
+            "name": "trigger_verbs/gag",
+            "value": 366343.93936950143,
+            "range": "366306..366384",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 366306..366384 ns/iter\nThroughput input: {\"Elements\": 500}"
+          },
+          {
+            "name": "trigger_verbs/highlight",
+            "value": 702162.3872222222,
+            "range": "695463..714829",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 695463..714829 ns/iter\nThroughput input: {\"Elements\": 500}"
+          },
+          {
+            "name": "trigger_verbs/read_echo",
+            "value": 620624.0934243177,
+            "range": "620394..620870",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 620394..620870 ns/iter\nThroughput input: {\"Elements\": 500}"
+          },
+          {
+            "name": "upsert_room/single/10k",
+            "value": 14728891.419999998,
+            "range": "1.45646e+07..1.49617e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.45646e+07..1.49617e+07 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "upsert_room/single/1k",
+            "value": 13065360.953333335,
+            "range": "1.3045e+07..1.30857e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.3045e+07..1.30857e+07 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "upsert_room/single/50k",
+            "value": 19346417.288461536,
+            "range": "1.9198e+07..1.95586e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.9198e+07..1.95586e+07 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "upsert_rooms/batch_10k/1",
+            "value": 14791571.932352941,
+            "range": "1.47162e+07..1.4865e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.47162e+07..1.4865e+07 ns/iter\nThroughput input: {\"Elements\": 1}"
+          },
+          {
+            "name": "upsert_rooms/batch_10k/16",
+            "value": 14897867.052941177,
+            "range": "1.48775e+07..1.49182e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.48775e+07..1.49182e+07 ns/iter\nThroughput input: {\"Elements\": 16}"
+          },
+          {
+            "name": "upsert_rooms/batch_10k/256",
+            "value": 15359654.29375,
+            "range": "1.53115e+07..1.54064e+07",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 1.53115e+07..1.54064e+07 ns/iter\nThroughput input: {\"Elements\": 256}"
+          },
+          {
+            "name": "write_and_flush/J16/W8_mixed",
+            "value": 17994.106841240355,
+            "range": "17989.9..17998.4",
+            "unit": "ns/iter",
+            "extra": "Run: weekly main\nSource: 2b248e5857b154a4cde9e446a1af33ad21038dc2\nAMI: ami-0cd54adbad90ecaa2\nCriterion statistic: mean\nSampling: Flat\n95% CI: 17989.9..17998.4 ns/iter\nThroughput input: {\"Elements\": 16}"
           }
         ]
       }
